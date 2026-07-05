@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/action_portal"
+            android:icon="@android:drawable/ic_menu_share"
+            android:title="Parent-Teacher Portal" />
+
+        <item
+            android:id="@+id/action_diary"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Teacher's Diary" />
+
+        <item
+            android:id="@+id/action_semester_mgmt"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Semester Management" />
+
+        <item
+            android:id="@+id/action_profile"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="My Profile" />
+
+        <item
+            android:id="@+id/action_about"
+            android:icon="@android:drawable/ic_menu_info_details"
+            android:title="About" />
+    </group>
+
+</menu>

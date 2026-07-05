@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background (gray) -->
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="@color/gray_medium" />
+        </shape>
+    </item>
+
+    <!-- Progress (blue gradient) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="4dp" />
+                <gradient
+                    android:startColor="@color/primary_blue"
+                    android:endColor="@color/secondary_teal"
+                    android:angle="90" />
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>

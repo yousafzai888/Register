@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvStudentInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Student Name"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:textColor="@color/text_primary"/>
+
+    <Button
+        android:id="@+id/btnPresent"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="PRESENT"
+        android:backgroundTint="@color/status_present"
+        android:textColor="@color/white"
+        android:layout_marginBottom="12dp"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnAbsent"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="ABSENT"
+        android:backgroundTint="@color/status_absent"
+        android:textColor="@color/white"
+        android:layout_marginBottom="12dp"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnLeave"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="LEAVE"
+        android:backgroundTint="@color/status_leave"
+        android:textColor="@color/white"
+        android:layout_marginBottom="12dp"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnStruckOff"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="STRUCK OFF"
+        android:backgroundTint="@color/status_unmarked"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BACK"
+        style="@style/Widget.MaterialComponents.Button.TextButton"/>
+
+</LinearLayout>

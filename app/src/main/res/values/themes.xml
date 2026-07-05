@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Register" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/primary_dark_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/secondary_teal</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark_teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Surface and Background Colors -->
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:colorBackground">@color/bg_light</item>
+        <item name="colorSurface">@color/surface_primary</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Status Bar Configuration -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@color/primary_blue</item>
+        <item name="android:navigationBarColor">@color/bg_light</item>
+
+        <!-- Use dark icons in light theme for better visibility -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <item name="android:fitsSystemWindows">false</item>
+
+        <!-- Text Appearance -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:editTextColor">@color/text_primary</item>
+
+        <!-- Shape Appearance -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Register.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Register.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Register.LargeComponent</item>
+
+        <!-- Dialog and Menu Styles -->
+        <item name="alertDialogTheme">@style/Theme.Register.AlertDialog</item>
+        <item name="android:spinnerStyle">@style/Widget.Register.Spinner</item>
+    </style>
+
+    <style name="Theme.Register.AlertDialog" parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
+        <item name="android:windowBackground">@color/surface_primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="colorAccent">@color/primary_blue</item>
+    </style>
+
+    <style name="Widget.Register.Spinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:backgroundTint">@color/primary_blue</item>
+    </style>
+
+    <!-- Shape Definitions -->
+    <style name="ShapeAppearance.Register.SmallComponent" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="ShapeAppearance.Register.MediumComponent" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="ShapeAppearance.Register.LargeComponent" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Theme Variations -->
+    <style name="Theme.Register.Green" parent="Theme.Register">
+        <item name="colorPrimary">@color/theme_green</item>
+        <item name="colorPrimaryVariant">@color/theme_green_dark</item>
+        <item name="android:statusBarColor">@color/theme_green</item>
+    </style>
+
+    <style name="Theme.Register.Purple" parent="Theme.Register">
+        <item name="colorPrimary">@color/theme_purple</item>
+        <item name="colorPrimaryVariant">@color/theme_purple_dark</item>
+        <item name="android:statusBarColor">@color/theme_purple</item>
+    </style>
+
+    <style name="Theme.Register.Red" parent="Theme.Register">
+        <item name="colorPrimary">@color/theme_red</item>
+        <item name="colorPrimaryVariant">@color/theme_red_dark</item>
+        <item name="android:statusBarColor">@color/theme_red</item>
+    </style>
+
+    <style name="Theme.Register.Orange" parent="Theme.Register">
+        <item name="colorPrimary">@color/theme_orange</item>
+        <item name="colorPrimaryVariant">@color/theme_orange_dark</item>
+        <item name="android:statusBarColor">@color/theme_orange</item>
+    </style>
+
+    <style name="Theme.Register.Teal" parent="Theme.Register">
+        <item name="colorPrimary">@color/theme_teal</item>
+        <item name="colorPrimaryVariant">@color/theme_teal_dark</item>
+        <item name="android:statusBarColor">@color/theme_teal</item>
+    </style>
+</resources>

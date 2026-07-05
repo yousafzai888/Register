@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Number of periods on regular days (Mon-Thu, Sat):"
+        android:textSize="14sp"
+        android:textColor="?attr/colorOnSurface" />
+
+    <EditText
+        android:id="@+id/etRegularPeriods"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:text="8"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Number of periods on Friday:"
+        android:textSize="14sp"
+        android:textColor="?attr/colorOnSurface" />
+
+    <EditText
+        android:id="@+id/etFridayPeriods"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:text="6" />
+
+</LinearLayout>

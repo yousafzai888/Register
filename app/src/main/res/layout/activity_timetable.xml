@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_light"
+    android:fitsSystemWindows="true">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/card_bg"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="My Timetable"
+            app:titleTextColor="@color/primary_blue"
+            app:navigationIcon="?attr/homeAsUpIndicator"
+            app:navigationIconTint="@color/primary_blue" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+
+            <TableLayout
+                android:id="@+id/tableTimetable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:stretchColumns="*">
+
+                <!-- Header Row -->
+                <TableRow
+                    android:background="@color/divider"
+                    android:padding="1dp">
+                    <TextView
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:padding="8dp"
+                        android:text="Period / Day"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:background="@color/card_bg"
+                        android:textColor="@color/text_primary"
+                        android:layout_margin="1dp"/>
+                    <TextView android:text="Mon" android:textStyle="bold" android:gravity="center" android:padding="8dp" android:background="@color/card_bg" android:textColor="@color/text_primary" android:layout_margin="1dp" android:layout_width="120dp"/>
+                    <TextView android:text="Tue" android:textStyle="bold" android:gravity="center" android:padding="8dp" android:background="@color/card_bg" android:textColor="@color/text_primary" android:layout_margin="1dp" android:layout_width="120dp"/>
+                    <TextView android:text="Wed" android:textStyle="bold" android:gravity="center" android:padding="8dp" android:background="@color/card_bg" android:textColor="@color/text_primary" android:layout_margin="1dp" android:layout_width="120dp"/>
+                    <TextView android:text="Thu" android:textStyle="bold" android:gravity="center" android:padding="8dp" android:background="@color/card_bg" android:textColor="@color/text_primary" android:layout_margin="1dp" android:layout_width="120dp"/>
+                    <TextView android:text="Fri" android:textStyle="bold" android:gravity="center" android:padding="8dp" android:background="@color/card_bg" android:textColor="@color/text_primary" android:layout_margin="1dp" android:layout_width="120dp"/>
+                    <TextView android:text="Sat" android:textStyle="bold" android:gravity="center" android:padding="8dp" android:background="@color/card_bg" android:textColor="@color/text_primary" android:layout_margin="1dp" android:layout_width="120dp"/>
+                </TableRow>
+
+                <!-- 8 Periods will be added dynamically in code -->
+
+            </TableLayout>
+        </ScrollView>
+    </HorizontalScrollView>
+
+</LinearLayout>

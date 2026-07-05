@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Register - Attendance Manager</string>
+    <string name="app_version">Version %1$s</string>
+
+    <!-- TAB NAVIGATION -->
+    <string name="nav_home">Home</string>
+    <string name="nav_classes">Classes</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- HOME SCREEN -->
+    <string name="label_current_class">Current Class</string>
+    <string name="label_total_students">Total Students</string>
+    <string name="label_marked_today">Marked Today</string>
+    <string name="label_pending">Pending</string>
+    <string name="label_marked_percentage">Attendance Progress</string>
+    <string name="label_target">Target</string>
+    <string name="label_mark_attendance">Mark Attendance</string>
+    <string name="label_change_class">Change Class</string>
+    <string name="label_view_sheet_short">Attendance Sheet</string>
+    <string name="label_records_short">Student Records</string>
+
+    <!-- BUTTONS & ACTIONS -->
+    <string name="action_call">Call</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_copy_day">Copy Day</string>
+    <string name="fab_add_class">Add New Class</string>
+    <string name="btn_check_update">Check for Update</string>
+
+    <!-- STATUS OPTIONS -->
+    <string name="status_present">Present</string>
+    <string name="status_absent">Absent</string>
+    <string name="status_leave">Leave</string>
+    <string name="status_struck_off">Struck Off</string>
+    <string name="label_select_status">Select Attendance Status</string>
+
+    <!-- LABELS & HEADERS -->
+    <string name="label_attendance">Attendance</string>
+    <string name="label_school_information">School Information</string>
+    <string name="label_all_settings">All Settings</string>
+    <string name="label_about_app">About App</string>
+    <string name="label_current_settings">Current Settings</string>
+
+    <!-- HINTS & PLACEHOLDERS -->
+    <string name="hint_school_name">Enter School Name</string>
+    <string name="hint_teacher_name">Enter Teacher Name</string>
+    <string name="hint_contact_number">Enter Contact Number</string>
+    <string name="hint_fine_amount">Fine per Absent (Rs)</string>
+    <string name="hint_consecutive_days">Consecutive Days Threshold</string>
+    <string name="hint_sms_template">Enter SMS Template</string>
+    <string name="hint_count">Count</string>
+    <string name="hint_search_student">Search Student</string>
+
+    <!-- MESSAGES -->
+    <string name="msg_no_classes">No classes yet. Tap + to add a new class.</string>
+    <string name="msg_no_students">No students in this class.</string>
+    <string name="msg_attendance_marked">Attendance marked successfully!</string>
+    <string name="msg_no_data">No data available</string>
+    <string name="msg_checking_updates">Checking for updates…</string>
+    <string name="msg_update_failed">Update check failed: %1$s</string>
+
+    <!-- SECTION HEADERS -->
+    <string name="section_school_information">School Information</string>
+    <string name="section_attendance_settings">Attendance Settings</string>
+    <string name="section_sms_settings">SMS Notifications</string>
+    <string name="section_attendance_reports">Attendance Reports</string>
+    <string name="section_result_management">Result Management</string>
+    <string name="section_analytics">Analytics</string>
+
+    <!-- OTHER -->
+    <string name="label_skip_sunday">Skip Sunday</string>
+    <string name="label_skip_saturday">Skip Saturday</string>
+    <string name="label_set_notification_time">Set Notification Time</string>
+    <string name="sms_template_help">Use {name}, {status}, {school} as variables</string>
+
+    <!-- PORTAL ACTIVITY -->
+    <string name="sms_progress_processed">Total: %1$d (Processed: %2$d)</string>
+    <string name="sms_progress_sent">Success: %1$d</string>
+    <string name="sms_progress_failed">Failed: %1$d</string>
+    <string name="student_roll_no">Roll: %1$s</string>
+    <string name="sms_template">Dear Parent, your ward {name} was absent from {class} on {date}.
+        Please contact the school for details.
+    </string>
+
+    <!-- NOTES ACTIVITY -->
+    <string name="label_attachment">Attachment: %1$s</string>
+    <string name="status_recording">Recording…</string>
+    <string name="status_voice_attached">Voice Note Attached</string>
+    <string name="msg_media_encrypted">Media attached and encrypted</string>
+    <string name="title_new_note">New Note</string>
+    <string name="title_edit_note">Edit Note</string>
+    <string name="label_note_type_bracket">[%1$s]</string>
+    <string name="menu_camera">Camera</string>
+    <string name="menu_video">Video Note</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_voice">Voice Note</string>
+    <string name="hint_note_title">Note Title</string>
+    <string name="hint_note_content">Note Description</string>
+    <string name="auto_title_image">Image Note</string>
+    <string name="auto_title_video">Video Note</string>
+    <string name="auto_title_voice">Voice Note</string>
+    <string name="action_add_row">Add Row</string>
+    <string name="action_save_db">Save to Database</string>
+
+    <!-- SEMESTER MANAGEMENT -->
+    <string name="menu_semester_management">Semester Management</string>
+    <string name="menu_set_semester_duration">Set Semester Duration</string>
+    <string name="menu_add_summer_vacations">Add Summer Vacations</string>
+    <string name="menu_add_winter_vacations">Add Winter Vacations</string>
+    <string name="menu_semester_stats">Semester Stats</string>
+    <string name="msg_coming_soon">Coming soon</string>
+
+    <string name="quote_format">“%1$s”</string>
+    <string name="author_format">— %1$s</string>
+    <string name="work_format">(%1$s)</string>
+
+    <!-- ACCESSIBILITY -->
+    <string name="desc_sort_students">Sort Students</string>
+
+    <!-- BOOK MANAGEMENT -->
+    <string name="label_books_issued">Books Issued</string>
+    <string name="label_books_returned">Books Returned</string>
+
+    <string-array name="splash_quotes">
+        <item>[Kids] don\'t remember what you try to teach them. They remember what you are.|Jim Henson|It\'s Not Easy Being Green: And Other Things to Consider</item>
+        <item>It would seem that you have no useful skill or talent whatsoever,\" he said. \"Have you thought of going into teaching?|Terry Pratchett|Mort</item>
+        <item>The mediocre teacher tells. The good teacher explains. The superior teacher demonstrates. The great teacher inspires.|William Arthur Ward|</item>
+        <item>Those who know, do. Those that understand, teach.|Aristotle|</item>
+        <item>In learning you will teach, and in teaching you will learn.|Phil Collins|</item>
+        <item>We never know which lives we influence, or when, or why.|Stephen King|</item>
+        <item>You cannot teach a man anything, you can only help him find it within himself.|Galileo|</item>
+        <item>If a man is to shed the light of the sun upon other men, he must - first of all - have it within himself.|Romain Rolland|</item>
+        <item>Real learning comes about when the competitive spirit has ceased.|J. Krishnamurti|</item>
+        <item>I never teach my pupils, I only attempt to provide the conditions in which they can learn.|Albert Einstein|</item>
+        <item>Bodily exercise, when compulsory, does no harm to the body; but knowledge which is acquired under compulsion obtains no hold on the mind.|Plato|The Republic</item>
+        <item>Experience teaches only the teachable.|Aldous Huxley|</item>
+        <item>No one learns as much about a subject as one who is forced to teach it.|Peter Drucker|</item>
+        <item>The object of teaching a child is to enable him to get along without a teacher.|Elbert Hubbard|</item>
+        <item>Teaching is not a lost art, but the regard for it is a lost tradition.|Jacques Barzun|</item>
+        <item>Share your knowledge. It is a way to achieve immortality.|Dalai Lama XIV|</item>
+        <item>Genius is the ability to independently arrive at and understand concepts that would normally have to be taught by another person.|Immanuel Kant|</item>
+        <item>Proper teaching is recognized with ease. You can know it without fail because it awakens within you that sensation which tells you this is something you have always known.|Frank Herbert|Dune</item>
+        <item>Rewards and punishment is the lowest form of education.|Chuang Tzu|</item>
+        <item>The job of an educator is to teach students to see vitality in themselves|Joseph Campbell|</item>
+        <item>A teacher who loves learning earns the right and the ability to help others learn.|Ruth Beechick|An Easy Start in Arithmetic</item>
+        <item>Everybody who is incapable of learning has taken to teaching.|Oscar Wilde|</item>
+        <item>A teacher who cannot explain any abstract subject to a child does not himself thoroughly understand his subject; if he does not attempt to break down his knowledge to fit the child\'s mind, he does not understand teaching.|Fulton J. Sheen|Life Is Worth Living</item>
+        <item>I taught you everything you know. But I did not teach you everything I know.|Orson Scott Card|Ender’s Game</item>
+        <item>You teach me, I forget. You show me, I remember. You involve me, I understand.|Edward O. Wilson|</item>
+        <item>Once she knows how to read there\'s only one thing you can teach her to believe in and that is herself.|Virginia Woolf|Monday or Tuesday</item>
+        <item>Evil prevails when good people do nothing.|Erin Gruwell|The Freedom Writers Diary</item>
+        <item>Give the pupils something to do, not something to learn; and the doing is of such a nature as to demand thinking; learning naturally results.|John Dewey|</item>
+        <item>The learning process is something you can incite, literally incite, like a riot.|Audre Lorde|</item>
+        <item>I\'m not a teacher: only a fellow traveler of whom you asked the way. I pointed ahead - ahead of myself as well as you.|George Bernard Shaw|</item>
+        <item>I am always ready to learn although I do not always like being taught.|Winston S. Churchill|</item>
+        <item>Those who don\'t know must learn from those who do.|Plato|The Republic</item>
+        <item>Formal education teaches how to stand, but to see the rainbow you must come out and walk many steps on your own.|Amit Ray|Nonviolence: The Transforming Power</item>
+        <item>The true teacher defends his pupils against his own personal influence.|Amos Bronson Alcott|</item>
+        <item>You want to know how I think art should be taught to children? Take them to a museum and say, \'This is art, and you can\'t do it.|Steve Martin|An Object of Beauty</item>
+        <item>With too much pride a man cannot learn a thing. In and of itself, learning teaches you how foolish you are.|Criss Jami|Killosophy</item>
+        <item>In a completely rational society, the best of us would be teachers and the rest of us would have to settle for something else.|Lee Iacocca|</item>
+        <item>So long as we learn it doesn’t matter who teaches us, does it?|E.R. Braithwaite|To Sir, With Love</item>
+        <item>We must become what we wish to teach.|Nathaniel Branden|Six Pillars of Self-Esteem</item>
+        <item>Whoever teaches without emancipating stultifies.|Jacques Ranciere|</item>
+        <item>My words itch at your ears till you understand them|Walt Whitman|Song of Myself</item>
+        <item>To know how to suggest is the art of teaching.|Henri Frederic Amiel|</item>
+        <item>Teaching is only demonstrating that it is possible. Learning is making it possible for yourself.|Paulo Coelho|The Pilgrimage</item>
+        <item>The whole art of teaching is only the art of awakening the natural curiosity of the mind for the purpose of satisfying it afterwards.|Anatole France|</item>
+        <item>The best way to learn is to do; the worst way to teach is to talk.|Paul Halmos|</item>
+        <item>The teacher must adopt the role of facilitator not content provider.|Lev S. Vygotsky|</item>
+        <item>Do not give them a candle to light the way, teach them how to make fire instead. That is the meaning of enlightenment.|Kamand Kojouri|</item>
+        <item>The years teach us much, which the days never knew.|Ralph Waldo Emerson|</item>
+        <item>Seeking knowledge is an obligation upon every Muslim.|Prophet Muhammad|</item>
+        <item>Whoever takes a path in search of knowledge, Allah will make easy for him a path to Paradise.|Prophet Muhammad|</item>
+    </string-array>
+</resources>
